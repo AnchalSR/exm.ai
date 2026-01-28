@@ -1,0 +1,20 @@
+# Render Blueprint - place this file at the root of your Git repo.
+# Backend API service (FastAPI).
+
+services:
+  - type: web
+    name: exm-api
+    runtime: python
+    rootDir: backend
+
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.0"
+      # Add these environment variables in Render dashboard:
+      # - GEMINI_API_KEY (required)
+      # - ALLOWED_ORIGINS (optional, defaults to "*")
+      # - DB_PATH (optional, defaults to ./papers.db)
+      # - UPLOAD_DIR (optional, defaults to ./uploads)

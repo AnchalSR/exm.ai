@@ -1,0 +1,11 @@
+fastapi>=0.100.0
+uvicorn[standard]>=0.22.0
+pdfplumber>=0.10.0
+google-generativeai>=0.3.0
+Pillow>=10.0.0
+python-multipart>=0.0.6
+python-dotenv>=1.0.0
+
+# Optional OCR dependencies (install separately if needed)
+# easyocr>=1.7.0
+# pytesseract>=0.3.10
