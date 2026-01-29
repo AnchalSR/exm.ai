@@ -2,12 +2,23 @@ fastapi>=0.100.0
 uvicorn[standard]>=0.22.0
 gunicorn>=21.2.0
 
+# Supabase Client
+supabase>=2.3.0
+postgrest>=0.16.0
+
+# PDF Processing
 pdfplumber>=0.10.0
-google-generativeai>=0.3.0
 Pillow>=10.0.0
+
+# File Upload
 python-multipart>=0.0.6
+
+# Env Support
 python-dotenv>=1.0.0
 
-# Optional OCR dependencies (install separately if needed)
+# AI (Gemini)
+google-generativeai>=0.3.0
+
+# Optional OCR (enable if needed)
 # easyocr>=1.7.0
 # pytesseract>=0.3.10
